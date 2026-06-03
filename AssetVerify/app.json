@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "AssetVerify",
+    "slug": "assetverify",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#1E88E5"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.assetverify.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Camera is used to scan barcodes and QR codes on assets.",
+        "NSDocumentsFolderUsageDescription": "Required to import and export Excel files."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1E88E5"
+      },
+      "package": "com.assetverify.app",
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow AssetVerify to access your camera to scan barcodes."
+        }
+      ],
+      [
+        "expo-sqlite"
+      ]
+    ]
+  }
+}
